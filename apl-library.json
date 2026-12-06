@@ -1,0 +1,20 @@
+{
+  "name": "netapp_ontap",
+  "package": "netapp_ontap",
+  "version": "1.0.0",
+  "title": "مكتبة netapp_ontap — مكتبة netapp_ontap للغة APL للغة APL",
+  "description": "مكتبة netapp_ontap للغة APL. كلمات عربية للغة APL تلف حزمة netapp_ontap.",
+  "entry": "netapp_ontap_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "netapp_ontap"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "netapp_ontap"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-netapp_ontap"
+}
