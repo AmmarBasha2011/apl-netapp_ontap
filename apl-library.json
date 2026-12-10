@@ -3,7 +3,7 @@
  "package": "netapp_ontap",
  "version": "1.0.0",
  "title": "مكتبة netapp_ontap للغة APL",
- "description": "مكتبة netapp_ontap للغة APL. كلمات عربية للغة APL تلف حزمة netapp_ontap.",
+ "description": "استدعاء واجهات ONTAP REST من NetApp بأسماء عربية: الموارد والاستعلامات.",
  "entry": "netapp_ontap_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
